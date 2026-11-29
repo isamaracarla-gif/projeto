@@ -1030,6 +1030,30 @@ footer p:last-child {
 
     });
 
+
+function verificarResposta(resposta) {
+
+    const resultado = document.getElementById("resultado-dilema");
+
+    if (resposta === "b") {
+
+        resultado.innerHTML =
+            "Muito bem! Essa escolha demonstra responsabilidade individual, respeito ao espaço coletivo e consciência ambiental.";
+
+        resultado.style.color = "#27ae60";
+
+    } else {
+
+        resultado.innerHTML =
+            "Vamos refletir! Nossas atitudes individuais podem prejudicar outras pessoas e o meio ambiente. A melhor escolha é guardar a embalagem até encontrar um local adequado.";
+
+        resultado.style.color = "#c0392b";
+
+    }
+
+}
+
+
 </script>
 
 </body>
