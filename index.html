@@ -1019,7 +1019,7 @@ footer p:last-child {
 
     </div>
 
-        <p>Emprego ou poluição?:</p>
+        <p>Emprego ou poluição?</p>
 
         <p>
             Uma fábrica é a principal fonte de emprego de uma pequena cidade. Entretanto, suas atividades estão contaminando o rio utilizado pela população.
@@ -1039,10 +1039,29 @@ footer p:last-child {
             <button onclick="verificarResposta('b')">
                 B) Fechar a fábrica até que os danos ambientais sejam solucionados
             </button>
+        </div>
+    
+        <p> Comunidades tradicionais ou exploração mineral?</p>
 
-    <div>
+        <p>
+            Uma região habitada por comunidades tradicionais possui grandes reservas minerais. Uma mineradora deseja explorar esses recursos, prometendo investimentos, empregos e desenvolvimento.
+            Entretanto, a atividade pode comprometer rios, florestas, territórios e modos de vida tradicionais.
+        </p>
 
-    </div>
+        <p>
+            <strong>Você autorizaria a mineração?</strong>
+        </p>
+
+        <div class="alternativas">
+
+            <button onclick="verificarResposta('a')">
+                A) Não, pois os direitos das comunidades e a preservação territorial devem prevalecer.
+            </button>
+
+            <button onclick="verificarResposta('b')">
+                B) Sim, desde que haja compensação financeira e medidas de proteção ambiental.
+            </button>
+        </div>
 
     <p id="resultado-dilema"></p>
 
@@ -1232,9 +1251,46 @@ function verificarResposta(resposta) {
 
     }
 
+    if (resposta === "b") {
+
+        resultado.innerHTML =
+            "Muito bem! Essa escolha demonstra responsabilidade individual, respeito ao espaço coletivo e consciência ambiental.";
+
+        resultado.style.color = "#27ae60";}
+
+     else {
+
+        resultado.innerHTML =
+            "Vamos refletir! Você acha justo que a população tenha que adoecer para garantir sua sobrevivência econômica?";
+
+        resultado.style.color = "#c0392b";
+
+    }
+
+     if (resposta === "a") {
+
+        resultado.innerHTML =
+            "Muito bem! Essa escolha demonstra responsabilidade individual, respeito ao espaço coletivo e consciência ambiental.";
+
+        resultado.style.color = "#27ae60";}
+
+     else {
+
+        resultado.innerHTML =
+            "Vamos refletir! O desenvolvimento econômico pode justificar a perda da identidade cultural de um povo?";
+
+        resultado.style.color = "#c0392b";
+
+    }
+
+
+
+
+
+
+
+
 }
-
-
 </script>
 
 </body>
