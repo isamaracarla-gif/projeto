@@ -1019,53 +1019,6 @@ footer p:last-child {
 
     </div>
 
-    <div></div>
-        <p>Emprego ou poluição?</p>
-
-        <p>
-            Uma fábrica é a principal fonte de emprego de uma pequena cidade. Entretanto, suas atividades estão contaminando o rio utilizado pela população.
-            Fechar a fábrica protegeria o meio ambiente, mas deixaria centenas de famílias sem renda.
-        </p>
-
-        <p>
-            <strong>O que deve ser priorizado?</strong>
-        </p>
-
-        <div class="alternativas">
-
-            <button onclick="verificarResposta('a')">
-                A) Manter a fábrica funcionando para preservar os empregos.
-            </button>
-
-            <button onclick="verificarResposta('b')">
-                B) Fechar a fábrica até que os danos ambientais sejam solucionados
-            </button>
-        </div>
-    
-        <hr>
-
-        <p> Comunidades tradicionais ou exploração mineral?</p>
-
-        <p>
-            Uma região habitada por comunidades tradicionais possui grandes reservas minerais. Uma mineradora deseja explorar esses recursos, prometendo investimentos, empregos e desenvolvimento.
-            Entretanto, a atividade pode comprometer rios, florestas, territórios e modos de vida tradicionais.
-        </p>
-
-        <p>
-            <strong>Você autorizaria a mineração?</strong>
-        </p>
-
-        <div class="alternativas">
-
-            <button onclick="verificarResposta('a')">
-                A) Não, pois os direitos das comunidades e a preservação territorial devem prevalecer.
-            </button>
-
-            <button onclick="verificarResposta('b')">
-                B) Sim, desde que haja compensação financeira e medidas de proteção ambiental.
-            </button>
-        </div>
-
     <p id="resultado-dilema"></p>
 
 </div>
@@ -1253,46 +1206,6 @@ function verificarResposta(resposta) {
         resultado.style.color = "#c0392b";
 
     }
-
-    if (resposta === "b") {
-
-        resultado.innerHTML =
-            "Muito bem! Essa escolha demonstra responsabilidade individual, respeito ao espaço coletivo e consciência ambiental.";
-
-        resultado.style.color = "#27ae60";}
-
-     else {
-
-        resultado.innerHTML =
-            "Vamos refletir! Você acha justo que a população tenha que adoecer para garantir sua sobrevivência econômica?";
-
-        resultado.style.color = "#c0392b";
-
-    }
-
-     if (resposta === "a") {
-
-        resultado.innerHTML =
-            "Muito bem! Essa escolha demonstra responsabilidade individual, respeito ao espaço coletivo e consciência ambiental.";
-
-        resultado.style.color = "#27ae60";}
-
-     else {
-
-        resultado.innerHTML =
-            "Vamos refletir! O desenvolvimento econômico pode justificar a perda da identidade cultural de um povo?";
-
-        resultado.style.color = "#c0392b";
-
-    }
-
-
-
-
-
-
-
-
 }
 </script>
 
